@@ -6,7 +6,7 @@ Long-duration disability claims (10+ years) create disproportionate multi-year l
 
 ## Interactive Dashboard & Visual Preview
 
-- **Live Dashboard:** `[Deploy to Streamlit Community Cloud and add URL here]` *(run locally via `streamlit run app/dashboard.py`)*
+- **Live Dashboard:** [Launch Interactive Streamlit Dashboard](https://disability-claims-risk-segmentation.streamlit.app/) *(also runnable locally via `streamlit run app/dashboard.py`)*
 
 | Portfolio Risk Drivers | Customer Segmentation & Financial Exposure |
 | :---: | :---: |
